@@ -1,0 +1,12 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "m78-sublink-worker"
+main = "src/worker.jsx"
+compatibility_date = "2024-07-24"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "SUBLINK_KV", id = "53e955deba044593b8407908636ad94b" }
+]
+
+[assets]
+directory = "./public"
